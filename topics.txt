@@ -1,0 +1,36 @@
+##############
+shell
+bash shell
+Linux kernel 
+Linux boot sequence 
+Runlevels 
+File types 
+File system heirarchy 
+package mgmt
+rpm and yum 
+dpkg and apt 
+apt vs at-get 
+behind schedule
+file compression and archival 
+searching for files and patterns 
+IO redirection 
+Vi editor 
+Security incident
+linux accounts 
+Access control files 
+user mgmt 
+file permissions and ownership 
+ssh and scp 
+iptables intro 
+cronjobs 
+Networking issue 
+DNS
+networking basics 
+Where is my storage 
+Disk partitions 
+FIlesystem in linux 
+DAS NAS and SAN 
+NFS FIlesystem
+LVM 
+creating systemd service 
+systemd tools
